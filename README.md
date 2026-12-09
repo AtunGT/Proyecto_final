@@ -43,15 +43,6 @@ Sin Maven, con el wrapper (Windows, en PowerShell o CMD):
 
 `javafx:run` compila el proyecto y abre el simulador.
 
-## Pruebas
-
-```bash
-mvn test
-```
-
-32 pruebas JUnit 5 sobre el modelo (semáforos, monitores, pausa, terminación de hilos, simulación completa)
-y sobre el ViewModel (con un motor falso y con el modelo real), todas sin interfaz gráfica.
-
 ## Parámetros
 
 Se capturan en la pantalla de configuración antes de iniciar. El ViewModel valida cada valor y el botón
